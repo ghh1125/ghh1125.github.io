@@ -1,5 +1,23 @@
 [
   {
+    "title": "CausalAG: Causal Execution Graph Reasoning for Failure Attribution in Multi-Agent Systems.",
+    "authors": "Guoqing Ma, Jia Zhu, Weijie Shi, <strong>Hanghui Guo</strong>, Jiawei Shen, Yidan Liang, Jingjiang Liu, Zhangze Chen, Pasquale De Meo.",
+    "type": "accepted",
+    "isFirstAuthor": false,
+    "showOnHomepage": false,
+    "venue": "AAAI 2027",
+    "venueFull": "The 41st AAAI Conference on Artificial Intelligence (CCF A), 2027.",
+    "year": "2027",
+    "tags": [
+      {
+        "text": "PDF",
+        "link": ""
+      }
+    ],
+    "thumbnail": "assets/publications/causalag/framework.png",
+    "category": "conference"
+  },
+  {
     "title": "KCVR: Knowledge-Centric Video Reconstruction for Structured Pedagogical Summarization via Dynamic Graph Planning.",
     "authors": "Jingjiang Liu<sup>†</sup>, Jia Zhu<sup>†‡</sup>, <strong>Hanghui Guo</strong>, Weijie Shi, Yue Cui, Xiaokang Jin, Yilin Wang, Qingyu Niu, Jiawei Shen, Guoqing Ma, Yidan Liang, Shimin Di, Jiajie Xu<sup>‡</sup>.",
     "type": "accepted",
