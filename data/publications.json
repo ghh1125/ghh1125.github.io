@@ -272,6 +272,25 @@
     "category": "conference"
   },
   {
+    "title": "Autonomous scientific discovery: Towards the next paradigm of scientific research.",
+    "authors": "<strong>Hanghui Guo</strong><sup>†</sup>, Shimin Di<sup>†</sup>, Hanmo Liu, Jialiang Wang, Ling Yue, Wei Liu, Yiwen Pang, Yuyu Luo, Tianfan Fu, Jia Zhu, Shaowu Pan, Guixiang Li, Yi Du, Yongjun Xu, Lei Chen, Min-Ling Zhang<sup>‡</sup>.",
+    "type": "accepted",
+    "isFirstAuthor": true,
+    "showOnHomepage": true,
+    "featuredOrder": 0,
+    "venue": "The Innovation Reviews 2026",
+    "venueFull": "The Innovation Reviews, 2026.",
+    "year": "2026",
+    "tags": [
+      {
+        "text": "PDF",
+        "link": ""
+      }
+    ],
+    "thumbnail": "assets/publications/autonomous-scientific-discovery/framework.png",
+    "category": "journal"
+  },
+  {
     "title": "Multi-Path Causal Optimization for Claim Verification through Controlling Confounding.",
     "authors": "<strong>Hanghui Guo</strong>, Shimin Di, Pasquale De Meo, Zhangze Chen, Jia Zhu<sup>‡</sup>.",
     "type": "accepted",
