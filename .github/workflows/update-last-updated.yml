@@ -18,7 +18,7 @@ jobs:
       - name: Update footer month
         run: |
           CURRENT_MONTH="$(date -u '+%B %Y')"
-          sed -i -E "s/Last updated: [A-Za-z]+ [0-9]{4}/Last updated: ${CURRENT_MONTH}/g" *.html
+          sed -i -E "s/Last updated: [A-Za-z]+ [0-9]{4}/Last updated: ${CURRENT_MONTH}/g" *.html pages/*.html
 
       - name: Commit updated date
         run: |
@@ -28,6 +28,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add *.html
+          git add *.html pages/*.html
           git commit -m "Update last updated date"
           git push
