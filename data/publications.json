@@ -1,5 +1,23 @@
 [
   {
+    "title": "TokenCast: Forecasting Token Consumption During LLM Agent Execution.",
+    "authors": "Chaoqian Ouyang, Ling Yue, Libin Zheng, <strong>Hanghui Guo</strong>, Shengxiang Xu, Yishu Wang, Ran Li, Jian Yin, Shaowu Pan, Shimin Di.",
+    "type": "accepted",
+    "isFirstAuthor": false,
+    "showOnHomepage": false,
+    "venue": "ICLR 2027",
+    "venueFull": "The 15th International Conference on Learning Representations (CCF A), 2027.",
+    "year": "2027",
+    "tags": [
+      {
+        "text": "PDF",
+        "link": "https://arxiv.org/pdf/2609.35760"
+      }
+    ],
+    "thumbnail": "assets/publications/tokencast/framework.png",
+    "category": "conference"
+  },
+  {
     "title": "CausalAG: Causal Execution Graph Reasoning for Failure Attribution in Multi-Agent Systems.",
     "authors": "Guoqing Ma, Jia Zhu, Weijie Shi, <strong>Hanghui Guo</strong>, Jiawei Shen, Yidan Liang, Jingjiang Liu, Zhangze Chen, Pasquale De Meo.",
     "type": "accepted",
@@ -414,24 +432,6 @@
       }
     ],
     "thumbnail": "assets/publications/remoteevolver/framework.png",
-    "category": "arxiv"
-  },
-  {
-    "title": "TokenCast: Forecasting Token Consumption During LLM Agent Execution.",
-    "authors": "Chaoqian Ouyang, Ling Yue, Libin Zheng, <strong>Hanghui Guo</strong>, Shengxiang Xu, Yishu Wang, Ran Li, Jian Yin, Shaowu Pan, Shimin Di.",
-    "type": "preprint",
-    "isFirstAuthor": false,
-    "showOnHomepage": false,
-    "venue": "arXiv 2026",
-    "venueFull": "arXiv preprint, 2026.",
-    "year": "2026",
-    "tags": [
-      {
-        "text": "PDF",
-        "link": "https://arxiv.org/pdf/2609.35760"
-      }
-    ],
-    "thumbnail": "assets/publications/tokencast/framework.png",
     "category": "arxiv"
   },
   {
