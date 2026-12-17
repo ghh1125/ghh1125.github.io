@@ -222,6 +222,12 @@ function renderFeaturedPublications(container, publications) {
     container.appendChild(list);
 }
 
+const publicationCategoryLabels = {
+    conference: 'Conference',
+    journal: 'Journal',
+    arxiv: 'Preprints'
+};
+
 function renderAllPublicationsPage(container, publications, filter = getPublicationFilter(), category = 'all') {
     const filterIndicator = document.getElementById('filter-indicator');
 
@@ -244,8 +250,7 @@ function renderAllPublicationsPage(container, publications, filter = getPublicat
     if (category !== 'all') {
         filtered = filtered.filter(pub => pub.category === category);
         if (filterIndicator) {
-            const labels = {conference: 'Conference', journal: 'Journal', arxiv: 'arXiv'};
-            filterIndicator.textContent += ` (${labels[category]})`;
+            filterIndicator.textContent += ` (${publicationCategoryLabels[category]})`;
         }
     }
 
@@ -267,8 +272,7 @@ function renderAllPublications(container, publications) {
         return;
     }
 
-    const categories = [['conference', 'Conference'], ['journal', 'Journal'], ['arxiv', 'arXiv']];
-    categories.forEach(([category, label]) => {
+    Object.entries(publicationCategoryLabels).forEach(([category, label]) => {
         const items = publications.filter(pub => pub.category === category).sort(compareAllPublications);
         if (!items.length) return;
         const group = document.createElement('div');
