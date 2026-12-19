@@ -561,6 +561,13 @@ details summary {
     background: #eff6ff;
 }
 
+.pub-badge-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+}
+
 .pub-badge-highlight {
     display: inline-block;
     background-color: #ef4444;
@@ -570,6 +577,25 @@ details summary {
     padding: 0.16rem 0.5rem;
     border-radius: 999px;
     line-height: 1.2;
+}
+
+.pub-editor-pick {
+    color: #854d0e;
+    background: #fef3c7;
+    border: 1px solid #f3cf79;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.pub-editor-pick:hover,
+.pub-editor-pick:focus-visible {
+    background: #fde7a4;
+    text-decoration: underline;
+}
+
+.pub-editor-pick::before {
+    content: '★ ';
+    color: #b7791f;
 }
 
 .pub-list-item.with-thumbnail-expanded {

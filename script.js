@@ -327,6 +327,13 @@ function createPublicationItem(pub) {
     venueNameSpan.textContent = venueText;
     line3.appendChild(venueNameSpan);
 
+    const badgeText = getHighlightBadge(pub.highlight);
+    const badges = badgeText ? document.createElement('span') : line3;
+    if (badgeText) {
+        badges.className = 'pub-badge-group';
+        line3.appendChild(badges);
+    }
+
     if (shouldShowVenueTag(pub.venue, venueFullName, venueShortName)) {
         const venueTag = document.createElement('span');
         venueTag.className = 'pub-venue-tag pub-venue-inline-tag';
@@ -339,15 +346,23 @@ function createPublicationItem(pub) {
             venueTag.classList.add('tag-conference');
         }
 
-        line3.appendChild(venueTag);
+        badges.appendChild(venueTag);
     }
 
-    const badgeText = getHighlightBadge(pub.highlight);
     if (badgeText) {
-        const badge = document.createElement('span');
+        const badge = document.createElement(pub.highlightUrl ? 'a' : 'span');
         badge.className = 'pub-badge-highlight';
         badge.textContent = badgeText;
-        line3.appendChild(badge);
+        if (pub.highlightUrl) {
+            badge.href = pub.highlightUrl;
+            badge.target = '_blank';
+            badge.rel = 'noopener noreferrer';
+        }
+        if (badgeText === 'Editor Pick') {
+            badge.classList.add('pub-editor-pick');
+            badge.title = 'Featured by the journal on ResearchGate';
+        }
+        badges.appendChild(badge);
     }
 
     content.appendChild(line3);
@@ -584,6 +599,9 @@ function updateFilterButtons(filter) {
 
 function getHighlightBadge(highlightText) {
     const text = String(highlightText || '').toLowerCase();
+    if (text === 'editor pick') {
+        return 'Editor Pick';
+    }
     if (text.includes('oral')) {
         return 'Oral';
     }
