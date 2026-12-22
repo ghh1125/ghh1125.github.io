@@ -129,13 +129,6 @@
     "figure": 2
   },
   {
-    "title": "TokenCast: Forecasting Token Consumption During LLM Agent Execution.",
-    "image": "assets/publications/tokencast/framework.png",
-    "source": "https://arxiv.org/pdf/2609.35760",
-    "page": 3,
-    "figure": 2
-  },
-  {
     "title": "DREvo: Distilling Recalibrated Historical Experience for Harness Self-Evolution.",
     "image": "assets/publications/drevo/framework.png",
     "source": "https://arxiv.org/pdf/2607.26722",
